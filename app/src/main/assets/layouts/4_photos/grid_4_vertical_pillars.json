@@ -1,0 +1,24 @@
+{
+  "id": "grid_4_vertical_pillars",
+  "displayName": "4 Pillars",
+  "slotCount": 4,
+  "category": "grid",
+  "preferredOrientation": "LANDSCAPE",
+  "geometry": {
+    "type": "split_tree",
+    "root": {
+      "type": "split",
+      "id": "root",
+      "axis": "HORIZONTAL",
+      "weights": [0.25, 0.25, 0.25, 0.25],
+      "minWeightFraction": 0.12,
+      "children": [
+        { "type": "leaf", "slotIndex": 0 },
+        { "type": "leaf", "slotIndex": 1 },
+        { "type": "leaf", "slotIndex": 2 },
+        { "type": "leaf", "slotIndex": 3 }
+      ]
+    }
+  },
+  "defaultStyle": { "outerMarginFactor": 0.015, "innerGutterFactor": 0.012, "cornerRadiusFactor": 0.014 }
+}

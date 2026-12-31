@@ -1,0 +1,53 @@
+{
+  "id": "grid_6_asymmetric_mosaic",
+  "displayName": "Staggered 3×2",
+  "slotCount": 6,
+  "category": "grid",
+  "preferredOrientation": "ANY",
+  "geometry": {
+    "type": "split_tree",
+    "root": {
+      "type": "split",
+      "id": "root",
+      "axis": "HORIZONTAL",
+      "weights": [0.34, 0.33, 0.33],
+      "minWeightFraction": 0.12,
+      "children": [
+        {
+          "type": "split",
+          "id": "col_0",
+          "axis": "VERTICAL",
+          "weights": [0.60, 0.40],
+          "minWeightFraction": 0.12,
+          "children": [
+            { "type": "leaf", "slotIndex": 0 },
+            { "type": "leaf", "slotIndex": 3 }
+          ]
+        },
+        {
+          "type": "split",
+          "id": "col_1",
+          "axis": "VERTICAL",
+          "weights": [0.38, 0.62],
+          "minWeightFraction": 0.12,
+          "children": [
+            { "type": "leaf", "slotIndex": 1 },
+            { "type": "leaf", "slotIndex": 4 }
+          ]
+        },
+        {
+          "type": "split",
+          "id": "col_2",
+          "axis": "VERTICAL",
+          "weights": [0.52, 0.48],
+          "minWeightFraction": 0.12,
+          "children": [
+            { "type": "leaf", "slotIndex": 2 },
+            { "type": "leaf", "slotIndex": 5 }
+          ]
+        }
+      ]
+    }
+  },
+  "defaultStyle": { "outerMarginFactor": 0.015, "innerGutterFactor": 0.012, "cornerRadiusFactor": 0.014 }
+}

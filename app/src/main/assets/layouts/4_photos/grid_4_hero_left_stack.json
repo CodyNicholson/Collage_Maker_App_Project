@@ -1,0 +1,33 @@
+{
+  "id": "grid_4_hero_left_stack",
+  "displayName": "Hero + Stack",
+  "slotCount": 4,
+  "category": "grid",
+  "preferredOrientation": "LANDSCAPE",
+  "geometry": {
+    "type": "split_tree",
+    "root": {
+      "type": "split",
+      "id": "root",
+      "axis": "HORIZONTAL",
+      "weights": [0.60, 0.40],
+      "minWeightFraction": 0.12,
+      "children": [
+        { "type": "leaf", "slotIndex": 0 },
+        {
+          "type": "split",
+          "id": "right_col",
+          "axis": "VERTICAL",
+          "weights": [0.3333, 0.3334, 0.3333],
+          "minWeightFraction": 0.12,
+          "children": [
+            { "type": "leaf", "slotIndex": 1 },
+            { "type": "leaf", "slotIndex": 2 },
+            { "type": "leaf", "slotIndex": 3 }
+          ]
+        }
+      ]
+    }
+  },
+  "defaultStyle": { "outerMarginFactor": 0.015, "innerGutterFactor": 0.012, "cornerRadiusFactor": 0.016 }
+}

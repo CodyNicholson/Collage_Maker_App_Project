@@ -1,0 +1,53 @@
+{
+  "id": "grid_6_classic_2x3",
+  "displayName": "Classic 2×3",
+  "slotCount": 6,
+  "category": "grid",
+  "preferredOrientation": "PORTRAIT",
+  "geometry": {
+    "type": "split_tree",
+    "root": {
+      "type": "split",
+      "id": "root",
+      "axis": "VERTICAL",
+      "weights": [0.3333, 0.3334, 0.3333],
+      "minWeightFraction": 0.12,
+      "children": [
+        {
+          "type": "split",
+          "id": "row_0",
+          "axis": "HORIZONTAL",
+          "weights": [0.5, 0.5],
+          "minWeightFraction": 0.12,
+          "children": [
+            { "type": "leaf", "slotIndex": 0 },
+            { "type": "leaf", "slotIndex": 1 }
+          ]
+        },
+        {
+          "type": "split",
+          "id": "row_1",
+          "axis": "HORIZONTAL",
+          "weights": [0.5, 0.5],
+          "minWeightFraction": 0.12,
+          "children": [
+            { "type": "leaf", "slotIndex": 2 },
+            { "type": "leaf", "slotIndex": 3 }
+          ]
+        },
+        {
+          "type": "split",
+          "id": "row_2",
+          "axis": "HORIZONTAL",
+          "weights": [0.5, 0.5],
+          "minWeightFraction": 0.12,
+          "children": [
+            { "type": "leaf", "slotIndex": 4 },
+            { "type": "leaf", "slotIndex": 5 }
+          ]
+        }
+      ]
+    }
+  },
+  "defaultStyle": { "outerMarginFactor": 0.015, "innerGutterFactor": 0.012, "cornerRadiusFactor": 0.014 }
+}

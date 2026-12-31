@@ -1,0 +1,40 @@
+{
+  "id": "poly_3_stacked_ribbons",
+  "displayName": "Stacked Ribbons",
+  "slotCount": 3,
+  "category": "polygon",
+  "preferredOrientation": "PORTRAIT",
+  "geometry": {
+    "type": "polygon_set",
+    "cells": [
+      {
+        "slotIndex": 0,
+        "vertices": [
+          { "x": 0.0, "y": 0.0 },
+          { "x": 1.0, "y": 0.0 },
+          { "x": 1.0, "y": 0.38 },
+          { "x": 0.0, "y": 0.30 }
+        ]
+      },
+      {
+        "slotIndex": 1,
+        "vertices": [
+          { "x": 0.0, "y": 0.30 },
+          { "x": 1.0, "y": 0.38 },
+          { "x": 1.0, "y": 0.62 },
+          { "x": 0.0, "y": 0.70 }
+        ]
+      },
+      {
+        "slotIndex": 2,
+        "vertices": [
+          { "x": 0.0, "y": 0.70 },
+          { "x": 1.0, "y": 0.62 },
+          { "x": 1.0, "y": 1.0 },
+          { "x": 0.0, "y": 1.0 }
+        ]
+      }
+    ]
+  },
+  "defaultStyle": { "outerMarginFactor": 0.015, "innerGutterFactor": 0.012, "cornerRadiusFactor": 0.014 }
+}

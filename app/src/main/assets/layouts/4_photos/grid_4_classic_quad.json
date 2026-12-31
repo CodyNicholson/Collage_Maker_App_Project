@@ -1,0 +1,42 @@
+{
+  "id": "grid_4_classic_quad",
+  "displayName": "Classic 2×2",
+  "slotCount": 4,
+  "category": "grid",
+  "preferredOrientation": "SQUARE",
+  "geometry": {
+    "type": "split_tree",
+    "root": {
+      "type": "split",
+      "id": "root",
+      "axis": "VERTICAL",
+      "weights": [0.5, 0.5],
+      "minWeightFraction": 0.12,
+      "children": [
+        {
+          "type": "split",
+          "id": "top_row",
+          "axis": "HORIZONTAL",
+          "weights": [0.5, 0.5],
+          "minWeightFraction": 0.12,
+          "children": [
+            { "type": "leaf", "slotIndex": 0 },
+            { "type": "leaf", "slotIndex": 1 }
+          ]
+        },
+        {
+          "type": "split",
+          "id": "bottom_row",
+          "axis": "HORIZONTAL",
+          "weights": [0.5, 0.5],
+          "minWeightFraction": 0.12,
+          "children": [
+            { "type": "leaf", "slotIndex": 2 },
+            { "type": "leaf", "slotIndex": 3 }
+          ]
+        }
+      ]
+    }
+  },
+  "defaultStyle": { "outerMarginFactor": 0.015, "innerGutterFactor": 0.012, "cornerRadiusFactor": 0.016 }
+}

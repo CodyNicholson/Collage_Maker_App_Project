@@ -1,0 +1,22 @@
+{
+  "id": "grid_2_equal_stack",
+  "displayName": "Equal Stack",
+  "slotCount": 2,
+  "category": "grid",
+  "preferredOrientation": "PORTRAIT",
+  "geometry": {
+    "type": "split_tree",
+    "root": {
+      "type": "split",
+      "id": "root",
+      "axis": "VERTICAL",
+      "weights": [0.5, 0.5],
+      "minWeightFraction": 0.12,
+      "children": [
+        { "type": "leaf", "slotIndex": 0 },
+        { "type": "leaf", "slotIndex": 1 }
+      ]
+    }
+  },
+  "defaultStyle": { "outerMarginFactor": 0.015, "innerGutterFactor": 0.012, "cornerRadiusFactor": 0.016 }
+}

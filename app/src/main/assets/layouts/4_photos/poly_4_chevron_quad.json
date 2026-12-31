@@ -1,0 +1,49 @@
+{
+  "id": "poly_4_chevron_quad",
+  "displayName": "Chevron Quad",
+  "slotCount": 4,
+  "category": "polygon",
+  "preferredOrientation": "ANY",
+  "geometry": {
+    "type": "polygon_set",
+    "cells": [
+      {
+        "slotIndex": 0,
+        "vertices": [
+          { "x": 0.0, "y": 0.0 },
+          { "x": 0.5, "y": 0.0 },
+          { "x": 0.5, "y": 0.56 },
+          { "x": 0.0, "y": 0.44 }
+        ]
+      },
+      {
+        "slotIndex": 1,
+        "vertices": [
+          { "x": 0.5, "y": 0.0 },
+          { "x": 1.0, "y": 0.0 },
+          { "x": 1.0, "y": 0.44 },
+          { "x": 0.5, "y": 0.56 }
+        ]
+      },
+      {
+        "slotIndex": 2,
+        "vertices": [
+          { "x": 0.0, "y": 0.44 },
+          { "x": 0.5, "y": 0.56 },
+          { "x": 0.5, "y": 1.0 },
+          { "x": 0.0, "y": 1.0 }
+        ]
+      },
+      {
+        "slotIndex": 3,
+        "vertices": [
+          { "x": 0.5, "y": 0.56 },
+          { "x": 1.0, "y": 0.44 },
+          { "x": 1.0, "y": 1.0 },
+          { "x": 0.5, "y": 1.0 }
+        ]
+      }
+    ]
+  },
+  "defaultStyle": { "outerMarginFactor": 0.015, "innerGutterFactor": 0.012, "cornerRadiusFactor": 0.014 }
+}

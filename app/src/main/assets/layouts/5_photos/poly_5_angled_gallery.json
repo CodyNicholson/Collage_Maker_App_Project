@@ -1,0 +1,58 @@
+{
+  "id": "poly_5_angled_gallery",
+  "displayName": "Angled Gallery",
+  "slotCount": 5,
+  "category": "polygon",
+  "preferredOrientation": "ANY",
+  "geometry": {
+    "type": "polygon_set",
+    "cells": [
+      {
+        "slotIndex": 0,
+        "vertices": [
+          { "x": 0.0, "y": 0.0 },
+          { "x": 0.56, "y": 0.0 },
+          { "x": 0.44, "y": 0.52 },
+          { "x": 0.0, "y": 0.52 }
+        ]
+      },
+      {
+        "slotIndex": 1,
+        "vertices": [
+          { "x": 0.56, "y": 0.0 },
+          { "x": 1.0, "y": 0.0 },
+          { "x": 1.0, "y": 0.52 },
+          { "x": 0.44, "y": 0.52 }
+        ]
+      },
+      {
+        "slotIndex": 2,
+        "vertices": [
+          { "x": 0.0, "y": 0.52 },
+          { "x": 0.30, "y": 0.52 },
+          { "x": 0.36, "y": 1.0 },
+          { "x": 0.0, "y": 1.0 }
+        ]
+      },
+      {
+        "slotIndex": 3,
+        "vertices": [
+          { "x": 0.30, "y": 0.52 },
+          { "x": 0.70, "y": 0.52 },
+          { "x": 0.64, "y": 1.0 },
+          { "x": 0.36, "y": 1.0 }
+        ]
+      },
+      {
+        "slotIndex": 4,
+        "vertices": [
+          { "x": 0.70, "y": 0.52 },
+          { "x": 1.0, "y": 0.52 },
+          { "x": 1.0, "y": 1.0 },
+          { "x": 0.64, "y": 1.0 }
+        ]
+      }
+    ]
+  },
+  "defaultStyle": { "outerMarginFactor": 0.015, "innerGutterFactor": 0.012, "cornerRadiusFactor": 0.014 }
+}
